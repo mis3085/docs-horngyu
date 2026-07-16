@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.horngyu.com/sitemap.xml
